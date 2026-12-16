@@ -208,7 +208,7 @@
     {
         "url": "https://raw.githubusercontent.com/atillak06/izle/builds/DiziPal.cs3",
         "status": 1,
-        "version": 106,
+        "version": 108,
         "name": "DiziPal",
         "internalName": "DiziPal",
         "authors": [
@@ -216,7 +216,7 @@
             "muratcesmecioglu"
         ],
         "description": "en yeni dizileri g\u00fcvenli ve h\u0131zl\u0131 \u015fekilde sunar.",
-        "fileSize": 29478,
+        "fileSize": 29475,
         "repositoryUrl": "https://github.com/atillak06/izle",
         "language": "tr",
         "tvTypes": [
@@ -225,12 +225,12 @@
         ],
         "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
         "apiVersion": 1,
-        "fileHash": "sha256-bbf7d982a2e3b27def4746f30ebb11a938732d76c19aacb04dfb6269e44ec3ba"
+        "fileHash": "sha256-a194e386fb47cde9b8a6f396ae7524b28af8c883342cd529077dc841d9fa17eb"
     },
     {
         "url": "https://raw.githubusercontent.com/atillak06/izle/builds/DiziPalOriginal.cs3",
         "status": 1,
-        "version": 86,
+        "version": 89,
         "name": "DiziPalOriginal",
         "internalName": "DiziPalOriginal",
         "authors": [
@@ -238,7 +238,7 @@
             "muratcesmecioglu"
         ],
         "description": "en yeni dizileri g\u00fcvenli ve h\u0131zl\u0131 \u015fekilde sunar.",
-        "fileSize": 25007,
+        "fileSize": 25003,
         "repositoryUrl": "https://github.com/atillak06/izle",
         "language": "tr",
         "tvTypes": [
@@ -247,7 +247,7 @@
         ],
         "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5476730839f69cf7993e336154b7fe23faf3f8b14062e9d28f9d84c8de0dafbd"
+        "fileHash": "sha256-5b29cb770d22d1da554c0897cfef31d567de0bd9fdcb9a7116821e3e2ba5f014"
     },
     {
         "url": "https://raw.githubusercontent.com/atillak06/izle/builds/DiziYou.cs3",
